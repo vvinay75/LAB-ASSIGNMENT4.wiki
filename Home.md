@@ -6,4 +6,4 @@ Created an Android Phone application using Google Maps API. Added functionality 
 
 **Application Icon**
 
-![](https://github.com/vvinay75/LAB-ASSIGNMENT4/blob/master/Documentation/ICON.png?raw=true)
+![](https://github.com/vvinay75/LAB-ASSIGNMENT4/blob/master/Source%20Code/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png?raw=true)
