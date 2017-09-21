@@ -4,4 +4,6 @@ Created an Android Phone application using Google Maps API. Added functionality 
 1)Street View Panorama and Map - Demonstrates how to show a Street View panorama and map.
 2)Styled Map - Demonstrates how to style a map.
 
-**## Application Icon**
+**Application Icon**
+
+![](https://github.com/vvinay75/LAB-ASSIGNMENT4/blob/master/Documentation/ICON.png?raw=true)
