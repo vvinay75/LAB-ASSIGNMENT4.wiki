@@ -27,7 +27,7 @@ Created an Android Phone application using Google Maps API. Added functionality 
 ## Login and Register Buttons
 ![](https://github.com/vvinay75/LAB-ASSIGNMENT4/blob/master/Documentation/signinpage.JPG?raw=true)
 
-## Login Screen and Validation
+## OAuth Login Screen and Validation with Facebook
 ![](https://github.com/vvinay75/LAB-ASSIGNMENT4/blob/master/Documentation/VALIDATION.JPG?raw=true)
 
 ## Register Screen
